@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Acesso - InfraWatch</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 🏠 TELA INICIAL -->
+    <div id="homeScreen" class="container home-screen">
+        <div class="header">
+            <div class="logo">📊</div>
+            <h1>InfraWatch</h1>
+            <p>Portal de Acesso Seguro</p>
+        </div>
+        
+        <div class="home-content">
+            <h2>Bem-vindo ao Sistema</h2>
+            <p>Acesse nossas plataformas integradas de monitoramento e suporte.</p>
+            <p>Tudo em um só lugar, seguro e organizado.</p>
+            
+            <button id="loginButton" class="login-button">
+                <span class="icon">🔐</span>
+                Acessar Portal
+            </button>
+
+            <button class="site-button" onclick="goToMainSite()">
+                <span class="icon">🏠</span>
+                Voltar ao Site
+            </button>
+        </div>
+        
+        <div class="footer">
+            &copy; 2025 InfraWatch. Todos os direitos reservados.
+        </div>
+    </div>
+
+    <!-- 🚀 TELA DE OPÇÕES -->
+    <div id="optionsScreen" class="container hidden">
+        <div class="header">
+            <div class="logo">🚀</div>
+            <h1>Plataformas</h1>
+            <p>Selecione o sistema desejado</p>
+        </div>
+        
+        <div class="options">
+            <button class="option-button grafana" onclick="redirectToGrafana()">
+                <span class="icon">📊</span>
+                Grafana Analytics
+            </button>
+            
+            <button class="option-button zoho" onclick="redirectToZoho()">
+                <span class="icon">💼</span>
+                Zoho Desk Support
+            </button>
+            
+            <button class="back-button" onclick="goBack()">
+                <span class="icon">←</span>
+                Voltar ao Início
+            </button>
+
+            <button class="site-return-button" onclick="goToMainSite()">
+                <span class="icon">🏠</span>
+                Voltar ao Site Principal
+            </button>
+        </div>
+        
+        <div class="footer">
+            Acesso seguro & criptografado
+        </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
